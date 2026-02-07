@@ -1,0 +1,689 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap");
+@import url('https://fonts.cdnfonts.com/css/century-gothic');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  font-family: "Playfair Display SC", serif;
+  overflow-x: hidden;
+}
+.wrapper{
+  width: 100%;
+  max-width: 420px;
+  background: #F3E9DD;
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: 1px;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: regular;
+}
+.title {
+  font-size: 23px;
+  text-align: center;
+}
+
+.section {
+  padding: 60px 20px;
+}
+
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("./16272c6c0f396bb83e0f420b3feb5448ef24a719.jpg") center/cover
+    no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  color: white;
+  padding: 20px;
+}
+
+.rsvp-top{
+  text-align: center;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: Regular;
+  padding-bottom: 70px;
+}
+
+.date {
+  font-size: clamp(25px, 5vw, 26px);
+  letter-spacing: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.rsvps-line,
+.line2,
+.title-line,
+.white-line {
+  width: 100%;
+  max-width: 200px;
+  height: 3px;
+  margin: 15px auto;
+}
+
+.rsvps-line,
+.white-line {
+  background: white;
+}
+.rsvp-line {
+  max-width: 240px;
+  height: 3px;
+  background: black;
+  margin: 0 auto;
+}
+.line2,
+.title-line {
+  background: black;
+}
+
+.names {
+  font-size: clamp(30px, 10vw, 45px);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 30px auto;
+  font-size: 20.5px;
+  max-width: 400px;
+  line-height: 1.5;
+  text-align: center;
+  font-family: "Century Gothic", "CenturyGothic", AppleGothic, sans-serif;
+}
+
+.images1,
+.image2 {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.calendar-wrapper {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  max-width: 350px;
+  width: 100%;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-size: 14px;
+  padding-top: 20px;
+}
+
+.day {
+  padding: 8px 0;
+  position: relative;
+}
+.ring {
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.date-line-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: -40px;
+}
+
+.date-line-wrapper .line {
+  flex: 1;
+  height: 2px;
+  background: #000;
+  margin-top: -18px;
+}
+.section .text2 {
+  padding-bottom: 20px;
+  font-family: "Century Gothic", "CenturyGothic", AppleGothic, sans-serif;
+  font-weight: 400;
+  font-style: regular;
+}
+.section .text3 {
+  padding-bottom: 20px;
+  font-family: "Century Gothic", "CenturyGothic", AppleGothic, sans-serif;
+  font-weight: 400;
+  font-style: regular;
+}
+
+.timing-card {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.timing-card .title {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-size: 30px;
+  text-align: center;
+  font-weight: normal;
+}
+
+.timing-wrapper {
+  display: flex;
+  justify-content: start;
+  gap: 20px;
+  text-align: left;
+}
+
+.timing-wrapper .vertical-sep {
+  height: 270px;
+}
+
+.icons img {
+  width: 40px;
+  display: block;
+  margin-bottom: 35px;
+}
+
+.vertical-sep {
+  width: 2px;
+  background: #000;
+}
+
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.event-time {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.countdown-card {
+  padding: 60px 10px;
+}
+
+.countdown-card .title {
+  padding-bottom: 30px;
+  text-align: center;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.digit {
+  width: 38px;
+  height: 48px;
+  background: #fff;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin: 2px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.wishes-section {
+  background: url("./7cb3b72c3059391f98e92506896edeb4d7f82151.jpg") center/cover
+    no-repeat;
+  padding: 80px 20px;
+}
+
+.wishes-card {
+  background: rgba(60, 40, 30, 0.85);
+  padding: 60px 20px;
+  border-radius: 15px;
+  height: 300px;
+  color: white;
+  max-width: 500px;
+  margin: 0 auto;
+  min-height: 250px;
+}
+
+.slide {
+  display: none;
+}
+.slide.active {
+  display: block;
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.slider-controls {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.slider-controls button {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 15px;
+  width: 40px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.button {
+    text-align: center;
+    margin-left: 0; /* Убрать отступ слева */
+    font-size: 12px;
+    display: block; /* Изменяем с inline-block на block */
+    background: #6a4a3c;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 15px;
+    text-decoration: none;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    max-width: 350px; /* Такая же ширина как у фото */
+}
+
+
+.button,
+.c-btn,
+.rsvp-confirm-btn,
+.rsvp-submit {
+  margin: 0 auto;
+  display: block;
+  background: #6a4a3c;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 15px;
+  text-decoration: none;
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+}
+.rsvp-confirm-btn {
+  margin-bottom: 110px;
+}
+.c-btn {
+  background-color: #fff;
+  color: black;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+
+.contact-section {
+  padding: 60px 20px;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: regular;
+}
+.contact-card {
+  background: #1a1a1a;
+  color: white;
+  padding: 40px 20px;
+  border-radius: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.contact-card h2{
+  padding-left: 30px;
+}
+
+.c-phone {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 20px 0;
+  text-align: center;
+}
+.c-name {
+  padding-top: 20px;
+  font-size: 22px;
+  text-align: center;
+  font-weight: normal;
+}
+.c-line {
+  height: 3px;
+  width: 250px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  margin-left: 30px;
+  background-color: #fff;
+}
+
+.rsvp-form {
+  max-width: 400px;
+  margin: 40px auto;
+  text-align: left;
+  margin-left: 0;
+  padding: 0 20px;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: regular;
+}
+.rsvp-form h3{
+  text-align: center;
+}
+.rsvp-form input[type="text"] {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid black;
+  background: transparent;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.radio,
+.check {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.footer-image {
+  height: 400px;
+  background: url("./60a01b877de9bb53b2c16194160eaf4b75e6c188.jpg") center/cover
+    no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding-left: 20px;
+  color: white;
+}
+.footer-content {
+  position: relative;
+  padding-top: 270px;
+  text-align: start;
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  font-style: regular;
+}
+
+.countdown-card {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 80px;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-weight: 600;
+}
+
+.digits {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.digit {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #e1e1e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-family: "Playfair Display", serif;
+}
+
+.wishes-section {
+  background: url("./7cb3b72c3059391f98e92506896edeb4d7f82151.jpg") center/cover
+    no-repeat;
+  padding: 100px 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.wishes-overlay {
+  width: 100%;
+  max-width: 600px;
+}
+
+.wishes-card {
+  background: rgba(60, 40, 30, 0.85);
+  padding: 50px 30px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+.wishes-card h2 {
+  padding-bottom: 20px;
+}
+.c-text{
+  text-align: center;
+}
+
+.slide {
+  display: none;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: regular;
+}
+.day img {
+  position: absolute;
+  width: 62px;
+  bottom: 1px;
+  right: 5px;
+}
+.slide.active {
+  display: block;
+}
+.flex {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 20px;
+  font-size: 23px;
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  font-style: regular;
+}
+.flex span {
+  padding-left: 5px;
+}
+
+.rsvp-top h2 {
+  padding-bottom: 13px;
+}
+.rsvp-sub {
+  padding-top: 10px;
+}
+.time-block {
+  width: 120px;
+}
+.label{
+  padding-left: 30px;
+}
+.section{
+  text-align: center;
+}
+.weekend{
+  color: #961717;
+}
+.month{
+  text-align: center;
+  font-size: 23px;
+}
+
+@media (max-width: 480px) {
+  .digit {
+    max-width: 35px;
+    height: 38px;
+    font-size: 14px;
+  }
+  .timer {
+    gap: 8px;
+  }
+  .label {
+    font-size: 10px;
+  }
+}
+
+/* ===== СТИЛИ ДЛЯ ВСПЛЫВАЮЩЕЙ АНКЕТЫ ===== */
+
+/* Затемнение фона */
+.form-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 999;
+}
+
+/* Скрытая форма (по умолчанию) */
+.hidden-form {
+    display: none !important;
+}
+
+/* Видимая форма (когда открыта) */
+.rsvp-form.popup-show {
+    display: block !important;
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    background: #F3E9DD;
+    padding: 40px 20px;
+    border-radius: 15px;
+    z-index: 1000 !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    max-width: 400px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    border: 2px solid #6a4a3c;
+    margin: 0 !important; /* ДОБАВИЛ ЭТУ СТРОКУ! */
+}
+
+/* Кнопка закрытия (крестик) */
+.close-form {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #6a4a3c;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.close-form:hover {
+    background: rgba(106, 74, 60, 0.1);
+}
+
+/* Блокировка прокрутки при открытой форме */
+body.no-scroll {
+    overflow: hidden;
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 480px) {
+    .digit {
+        max-width: 35px;
+        height: 38px;
+        font-size: 14px;
+    }
+    
+    .timer {
+        gap: 8px;
+    }
+    
+    .label {
+        font-size: 10px;
+    }
+    
+    /* Адаптация формы для мобильных */
+    .rsvp-form.popup-show {
+        padding: 30px 15px;
+        max-height: 85vh;
+    }
+    
+    .close-form {
+        top: 5px;
+        right: 5px;
+        font-size: 20px;
+        width: 25px;
+        height: 25px;
+    }
+    /* Меняем шрифт всей формы кроме верхней части */
+.rsvp-form {
+    font-family: 'Century Gothic', 'CenturyGothic', AppleGothic, sans-serif !important;
+}
+.wishes-card * {
+    font-family: 'Century Gothic', 'CenturyGothic', AppleGothic, sans-serif !important;
+}
+}
